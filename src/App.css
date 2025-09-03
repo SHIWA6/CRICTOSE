@@ -1,0 +1,8 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("./assets/grass.png");
+  background-repeat: repeat;   /* repeat ho ke poora cover kare */
+  background-size: auto;       /* natural size me */
+  font-family: sans-serif;
+}
